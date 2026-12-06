@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy — Sushil Kumar &amp; Falcon VPN</title>
-  <meta name="description" content="Official Privacy Policy for applications and services operated by Sushil Kumar at sushilkumar.tech, including Falcon VPN, Google OAuth authentication, and Razorpay billing.">
+  <title>Privacy Policy — Sushil Kumar, Cliphunt &amp; Falcon VPN</title>
+  <meta name="description" content="Official Privacy Policy for applications and services operated by Sushil Kumar at sushilkumar.tech, including Cliphunt (clips.sushilkumar.tech) YouTube API integration, Google OAuth Sign-In, and Falcon VPN.">
   <meta name="robots" content="index, follow">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="canonical" href="https://sushilkumar.tech/privacy-policy.html">
@@ -23,6 +23,7 @@
       </a>
       <nav class="flex items-center gap-4 text-xs font-mono">
         <a href="https://sushilkumar.tech/" class="text-slate-400 hover:text-teal-300 transition">Home</a>
+        <a href="https://clips.sushilkumar.tech/" target="_blank" rel="noreferrer" class="text-slate-400 hover:text-teal-300 transition">Cliphunt</a>
         <a href="https://sushilkumar.tech/terms-of-service.html" class="text-slate-400 hover:text-teal-300 transition">Terms of Service</a>
       </nav>
     </div>
@@ -30,65 +31,66 @@
 
   <main class="mx-auto max-w-4xl px-6 py-12 space-y-8">
     <div class="border-b border-slate-800 pb-6">
-      <span class="text-xs font-mono uppercase tracking-widest text-teal-300">Legal &amp; OAuth Compliance</span>
+      <span class="text-xs font-mono uppercase tracking-widest text-teal-300">Legal &amp; Google OAuth Compliance</span>
       <h1 class="mt-2 text-3xl sm:text-4xl font-bold text-slate-100 tracking-tight">Privacy Policy</h1>
       <p class="mt-2 text-xs font-mono text-slate-400">Effective Date: November 29, 2026 &middot; Last Updated: December 6, 2026</p>
     </div>
 
     <section class="space-y-4 text-sm leading-relaxed">
       <p>
-        This Privacy Policy explains how <strong class="text-slate-100">Sushil Kumar</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, protects, and handles information across our web platforms, software applications, and services hosted on <a href="https://sushilkumar.tech" class="text-teal-300 hover:underline">sushilkumar.tech</a> and its subdomains (including <a href="https://falcon.vpn.sushilkumar.tech" class="text-teal-300 hover:underline">falcon.vpn.sushilkumar.tech</a>).
+        This Privacy Policy explains how <strong class="text-slate-100">Sushil Kumar</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) collects, uses, stores, and protects information across our web platforms and applications hosted under <a href="https://sushilkumar.tech" class="text-teal-300 hover:underline">sushilkumar.tech</a>, including <strong class="text-slate-100">Cliphunt (ClipSmith)</strong> at <a href="https://clips.sushilkumar.tech" class="text-teal-300 hover:underline">clips.sushilkumar.tech</a> and <strong class="text-slate-100">Falcon VPN</strong> at <a href="https://falcon.vpn.sushilkumar.tech" class="text-teal-300 hover:underline">falcon.vpn.sushilkumar.tech</a>.
       </p>
     </section>
 
     <section class="rounded-xl bg-slate-950/70 border border-slate-800 p-6 space-y-3">
-      <h2 class="text-lg font-bold text-teal-300">1. Information We Collect</h2>
+      <h2 class="text-lg font-bold text-teal-300">1. Information We Collect &amp; Google OAuth Scopes</h2>
       <p class="text-sm text-slate-300">
-        We adhere strictly to data minimization principles and collect only the information necessary to authenticate users and deliver our services:
+        We follow strict data minimization principles and collect only the data explicitly authorized by you to provide core app functionality:
       </p>
-      <ul class="list-disc list-inside space-y-1.5 text-sm text-slate-300 pl-2">
-        <li><strong class="text-slate-100">Account &amp; Authentication Information:</strong> When you sign in using Google OAuth or register an account, we receive only the basic profile information you authorize (such as your name, email address, and profile picture URL) solely to identify your account and provision service access.</li>
-        <li><strong class="text-slate-100">Subscription &amp; Billing References:</strong> Transaction IDs, plan selections, and order statuses generated during checkout.</li>
-        <li><strong class="text-slate-100">Support Communications:</strong> Email messages or inquiries you send directly to our support email.</li>
+      <ul class="list-disc list-inside space-y-2 text-sm text-slate-300 pl-2">
+        <li><strong class="text-slate-100">Google Account Identity (<code>openid</code>, <code>userinfo.email</code>, <code>userinfo.profile</code>):</strong> Used solely to authenticate your login session, display your name and profile avatar in your workspace, and isolate your personal projects inside Cliphunt (<a href="https://clips.sushilkumar.tech" class="text-teal-300 hover:underline">clips.sushilkumar.tech</a>).</li>
+        <li><strong class="text-slate-100">YouTube Channel Metadata (<code>https://www.googleapis.com/auth/youtube.readonly</code>):</strong> Used strictly to read your connected YouTube channel title, handle, and thumbnail so you can verify and select the destination channel inside Cliphunt before publishing.</li>
+        <li><strong class="text-slate-100">YouTube Video Upload (<code>https://www.googleapis.com/auth/youtube.upload</code>):</strong> Used exclusively to upload and publish short-form video clips (e.g., YouTube Shorts) to your own YouTube channel when explicitly triggered or scheduled by you. We never upload, modify, or delete videos without your direct instruction.</li>
+        <li><strong class="text-slate-100">Subscription &amp; Billing References:</strong> Order IDs and payment confirmation status when subscribing to paid plans.</li>
       </ul>
     </section>
 
     <section class="rounded-xl bg-slate-950/70 border border-slate-800 p-6 space-y-3">
-      <h2 class="text-lg font-bold text-teal-300">2. Google OAuth &amp; Google User Data Disclosure</h2>
+      <h2 class="text-lg font-bold text-teal-300">2. Google API Services User Data &amp; Limited Use Compliance</h2>
       <p class="text-sm text-slate-300">
-        Our use and transfer of information received from Google APIs strictly adhere to the <strong class="text-slate-100">Google API Services User Data Policy</strong>, including the Limited Use requirements:
+        Cliphunt (<a href="https://clips.sushilkumar.tech" class="text-teal-300 hover:underline">clips.sushilkumar.tech</a>) uses <strong class="text-slate-100">YouTube API Services</strong>. Our use and transfer of information received from Google APIs strictly adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noreferrer" class="text-teal-300 underline">Google API Services User Data Policy</a>, including the <strong class="text-slate-100">Limited Use</strong> requirements:
       </p>
       <ul class="list-disc list-inside space-y-1.5 text-sm text-slate-300 pl-2">
-        <li>Google account data (such as email and basic profile) is used solely to authenticate your session, prevent unauthorized access, and manage your account preferences.</li>
-        <li>We do <strong class="text-slate-100">NOT</strong> sell, rent, trade, or share Google user data with third-party advertisers, data brokers, or unrelated external entities.</li>
-        <li>We do <strong class="text-slate-100">NOT</strong> use Google user data to train generalized AI/ML models or serve targeted advertisements.</li>
+        <li>Google user data and OAuth tokens are used exclusively to provide user-facing authentication, channel selection, and video upload features requested by the user.</li>
+        <li>We do <strong class="text-slate-100">NOT</strong> sell, rent, transfer, or share Google user data with advertisers, data brokers, or third parties.</li>
+        <li>We do <strong class="text-slate-100">NOT</strong> use Google user data or YouTube API data to serve targeted advertising or to train generalized AI/ML models.</li>
+        <li>By using YouTube publishing features in Cliphunt, you are also subject to the <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer" class="text-teal-300 underline">Google Privacy Policy</a>.</li>
       </ul>
     </section>
 
     <section class="rounded-xl bg-slate-950/70 border border-slate-800 p-6 space-y-3">
-      <h2 class="text-lg font-bold text-emerald-300">3. Strict Zero-Activity Logging (Falcon VPN)</h2>
+      <h2 class="text-lg font-bold text-teal-300">3. How to Revoke Google Access &amp; Request Data Deletion</h2>
       <p class="text-sm text-slate-300">
-        For Falcon VPN services, we operate ephemeral <strong class="text-slate-100">RAM-only RootFS nodes</strong> with no persistent traffic disk logging. We do NOT record, inspect, store, or share:
+        You remain in full control of your Google data and connected YouTube permissions at all times:
       </p>
       <ul class="list-disc list-inside space-y-1.5 text-sm text-slate-300 pl-2">
-        <li>Browsing history, visited URLs, or destination traffic</li>
-        <li>DNS queries (resolved locally in memory via Unbound 127.0.0.1)</li>
-        <li>Originating client IP addresses or physical location logs</li>
-        <li>Session bandwidth timestamps or packet payloads</li>
+        <li><strong class="text-slate-100">In-App Disconnect:</strong> You can disconnect your YouTube channel directly inside the Cliphunt workspace settings, which clears your stored OAuth tokens immediately.</li>
+        <li><strong class="text-slate-100">Google Security Settings:</strong> You can revoke Cliphunt&rsquo;s access at any time via the <a href="https://myaccount.google.com/permissions" target="_blank" rel="noreferrer" class="text-teal-300 underline">Google Security Settings &amp; Permissions page</a>.</li>
+        <li><strong class="text-slate-100">Account &amp; Data Deletion:</strong> To request full deletion of your stored profile, projects, and OAuth tokens, email <a href="mailto:sushilsrivastav012@gmail.com" class="text-teal-300 underline font-mono">sushilsrivastav012@gmail.com</a>. Verified deletion requests are completed within 7 business days.</li>
       </ul>
     </section>
 
     <section class="rounded-xl bg-slate-950/70 border border-slate-800 p-6 space-y-3">
-      <h2 class="text-lg font-bold text-teal-300">4. Payment Security (Razorpay)</h2>
+      <h2 class="text-lg font-bold text-emerald-300">4. Strict Zero-Activity Logging (Falcon VPN)</h2>
+      <p class="text-sm text-slate-300">
+        For Falcon VPN services (<a href="https://falcon.vpn.sushilkumar.tech" class="text-teal-300 hover:underline">falcon.vpn.sushilkumar.tech</a>), we operate ephemeral <strong class="text-slate-100">RAM-only RootFS nodes</strong> with no persistent traffic disk logging. We do NOT record, inspect, store, or share browsing history, visited URLs, DNS queries, source IP addresses, or session traffic payloads.
+      </p>
+    </section>
+
+    <section class="rounded-xl bg-slate-950/70 border border-slate-800 p-6 space-y-3">
+      <h2 class="text-lg font-bold text-teal-300">5. Payment Security (Razorpay)</h2>
       <p class="text-sm text-slate-300">
         All financial payments are processed securely by <strong class="text-slate-100">Razorpay Software Private Limited</strong> using 256-bit TLS encryption in compliance with <strong class="text-slate-100">PCI-DSS Level 1</strong> standards. We never collect, store, or process credit card numbers, debit card details, CVV codes, or UPI PINs on our servers.
-      </p>
-    </section>
-
-    <section class="rounded-xl bg-slate-950/70 border border-slate-800 p-6 space-y-3">
-      <h2 class="text-lg font-bold text-teal-300">5. Data Retention &amp; Deletion Requests</h2>
-      <p class="text-sm text-slate-300">
-        We retain account identifiers only while your account remains active or as required by applicable tax/billing law. You may request complete deletion of your account and associated personal data at any time by emailing <a href="mailto:sushilsrivastav012@gmail.com" class="text-teal-300 underline font-mono">sushilsrivastav012@gmail.com</a>. Verified deletion requests are processed within 7 business days.
       </p>
     </section>
 
@@ -96,7 +98,7 @@
       <h2 class="text-lg font-bold text-teal-300">6. Contact Information</h2>
       <div class="text-sm text-slate-300 space-y-1 font-mono">
         <p><span class="text-slate-400">Operator / Merchant:</span> Sushil Kumar</p>
-        <p><span class="text-slate-400">Website:</span> <a href="https://sushilkumar.tech" class="text-teal-300 hover:underline">https://sushilkumar.tech</a></p>
+        <p><span class="text-slate-400">Websites:</span> <a href="https://sushilkumar.tech" class="text-teal-300 hover:underline">https://sushilkumar.tech</a> &middot; <a href="https://clips.sushilkumar.tech" class="text-teal-300 hover:underline">https://clips.sushilkumar.tech</a></p>
         <p><span class="text-slate-400">Email:</span> <a href="mailto:sushilsrivastav012@gmail.com" class="text-teal-300 hover:underline">sushilsrivastav012@gmail.com</a></p>
         <p><span class="text-slate-400">Phone:</span> <a href="tel:+918317086640" class="text-teal-300 hover:underline">+91 8317086640</a></p>
         <p><span class="text-slate-400">Location:</span> Sector 62, Noida, Gautam Buddha Nagar, Uttar Pradesh — 201301, India</p>
@@ -109,6 +111,7 @@
       <span>Sushil Kumar &copy; 2026</span>
       <div class="flex items-center gap-4">
         <a href="https://sushilkumar.tech/" class="hover:text-teal-300 transition">Home</a>
+        <a href="https://clips.sushilkumar.tech/" target="_blank" rel="noreferrer" class="hover:text-teal-300 transition">Cliphunt</a>
         <a href="https://sushilkumar.tech/privacy-policy.html" class="text-teal-300">Privacy Policy</a>
         <a href="https://sushilkumar.tech/terms-of-service.html" class="hover:text-teal-300 transition">Terms of Service</a>
       </div>
